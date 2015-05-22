@@ -8,7 +8,7 @@
 </source>
 
 Пример XSL, помогающий пояснить работу:
-<source lang="xsl">
+<source lang="xml">
 <xsl:template match="a">
 <!-- тест -->
 	<xsl:comment> Если бы было no, мы бы обрабатывали <b/> и <c/> последовательно,
