@@ -4,12 +4,12 @@
 # Помимо заданных по-умолчанию правил можно для каждого конкретного тега в XSL явно задать правила, менающие (и расширяющие) поведение обработчика XSL. Для этого используется специальный атрибут t:fork, который может принимать следующие значения:
 #* <code>deny</code>: обработка процессором данного элемента не будет порождать новых задач (обработка вложенных элементов, однако, будет, т.е. вот этот код породит при исполнении 4 задачи:
 <source lang="xsl">
-	<xsl:for-each select="*" t:fork="deny">
-		<a>
-			<xsl:call-template name="a" t:fork="force"/>
-			<xsl:call-template name="b" t:fork="force"/>
-		</a>
-	</xsl:for-each>
+<xsl:for-each select="*" t:fork="deny">
+	<a>
+		<xsl:call-template name="a" t:fork="force"/>
+		<xsl:call-template name="b" t:fork="force"/>
+	</a>
+</xsl:for-each>
 </source>
 * `xsl:call-template` 
 * `xsl:apply-templates`
